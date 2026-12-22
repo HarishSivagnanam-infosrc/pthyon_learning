@@ -7,7 +7,7 @@ tickets = [
 
 status_options = ("Open", "Closed")
 
-
+#harish
 def view_tickets():
 
     print("\n ALL TICKETS ")
@@ -91,7 +91,7 @@ def ticket_summary():
 
         priorities.add(tickets[i]["priority"])
 
-    print("\n===== TICKET SUMMARY =====")
+    print("\n TICKET SUMMARY ")
     print("Total Tickets:", len(tickets))
     print("Open Tickets:", open_count)
     print("Closed Tickets:", closed_count)
