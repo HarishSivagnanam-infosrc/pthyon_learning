@@ -1,3 +1,2 @@
-fruits = ["Apple", "Mango", "Orange"]
-
-print("Grapes" not in fruits)
+thislist = ["apple", "banana", "cherry"]
+print(thislist)
